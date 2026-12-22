@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# apended 
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
